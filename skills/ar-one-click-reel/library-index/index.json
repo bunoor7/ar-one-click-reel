@@ -131,6 +131,12 @@
      "where": "skills/ar-one-click-reel/references/video-generator-tips.md §3"
     },
     {
+     "name": "Lighting director",
+     "gives": "Thirteen tested light phrases; pick one for a scene or offer three different moods; copied word for word into the Lighting field",
+     "when": "Stages 5 to 7, or when asked to light a scene",
+     "where": "skills/ar-one-click-reel/references/lighting-director.md"
+    },
+    {
      "name": "Breaking the safe pick",
      "gives": "Name the default, then move away from it",
      "when": "Any open creative choice",

@@ -161,6 +161,8 @@ Lighting must emphasize paper depth:
 
 Avoid flat illumination, harsh artificial CGI glow, and lighting that makes the paper lose its physical texture.
 
+To choose the key light of a scene, or to offer the creator three light options, use `lighting-director.md` (thirteen tested phrases, copied word for word into the Lighting field).
+
 ## Camera and image format
 
 - Default production format: vertical 9:16.

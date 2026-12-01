@@ -33,6 +33,7 @@ CATALOG = [
  ("look", "Look of the film", "Which paper look and palette?", [
   ("Styles and palettes", "Numbered style and palette boards", "Intake", "skills/ar-one-click-reel/assets/styles.json, palettes.json"),
   ("Newsprint diorama", "Sepia newsprint world, eye bars, one accent prop", "Politics, money, power", REF + "video-generator-tips.md §3"),
+  ("Lighting director", "Thirteen tested light phrases; pick one for a scene or offer three different moods; copied word for word into the Lighting field", "Stages 5 to 7, or when asked to light a scene", REF + "lighting-director.md"),
   ("Breaking the safe pick", "Name the default, then move away from it", "Any open creative choice", REF + "antialgorithm.md"),
  ]),
  ("sound", "Sound", "What does it sound like?", [
