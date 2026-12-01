@@ -54,6 +54,7 @@ Use: find the question, open the file in the last column. For motion tied to a w
 | --- | --- | --- | --- |
 | Styles and palettes | Numbered style and palette boards | Intake | `skills/ar-one-click-reel/assets/styles.json, palettes.json` |
 | Newsprint diorama | Sepia newsprint world, eye bars, one accent prop | Politics, money, power | `skills/ar-one-click-reel/references/video-generator-tips.md §3` |
+| Lighting director | Thirteen tested light phrases; pick one for a scene or offer three different moods; copied word for word into the Lighting field | Stages 5 to 7, or when asked to light a scene | `skills/ar-one-click-reel/references/lighting-director.md` |
 | Breaking the safe pick | Name the default, then move away from it | Any open creative choice | `skills/ar-one-click-reel/references/antialgorithm.md` |
 
 ## Sound

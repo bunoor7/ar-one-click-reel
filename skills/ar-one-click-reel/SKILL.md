@@ -56,6 +56,7 @@ Read each file when its stage is reached. Do not load them all up front.
 | `references/content-and-integrity.md` | Narration language options, the content universe (categories A to L), editorial and factual integrity, special handling of Islamic subjects. Read at Stages 3 and 4. |
 | `references/storytelling.md` | Storytelling philosophy and the golden visual rule. Read at Stages 3 to 5. |
 | `references/art-direction.md` | Paper art direction, how people are built, paper-world immersion, Arabic typography and title legibility, composition, color and lighting, camera and format, creative originality. Read at Stages 5 to 8. |
+| `references/lighting-director.md` | Lighting director: thirteen tested light phrases (golden hour, blue hour, moonlight, backlight, silhouette, top, soft, hard, low key, window, candle, neon, god rays), how to choose one or three for a scene, and how to write it into the Lighting field. Read at Stages 5 to 7, or when the creator asks to light a scene. |
 | `references/characters.md` | Character design and continuity. Read at Stage 6. |
 | `references/animation-and-sound.md` | Animation philosophy, timing and narration sync, sound design. Read at Stages 9 and 10. |
 | `references/stages.md` | The full specification of every production stage. Read the section for the current stage before executing it. |

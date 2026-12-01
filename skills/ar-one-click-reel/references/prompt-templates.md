@@ -93,6 +93,7 @@ reserved at {top / upper third / lower third} for the title; all important
 content inside the central safe area of the vertical frame.
 Palette: {colors}. Mood: {emotional atmosphere}. Lighting: {key light
 direction and quality}.
+(For the lighting field, take one phrase word for word from `lighting-director.md`.)
 
 Character identity: {character ID} must match the attached approved
 reference image exactly: same face, head shape, hair, facial hair, body
