@@ -1194,8 +1194,6 @@ Sound must reinforce the tactile paper world. Use subtle paper ASMR elements whe
 - Gentle paper movement
 - Tiny handcrafted mechanical sounds
 
-Private sounds (the owner's copy only): `assets/sounds/essentials-sfx/` holds six effects (knife draw, heartbeat, timer, reverse crash, Mac typing, shutter with whoosh). Read its `README.md` for when to use each. The owner approved them; use them only when the moment calls for one, since they are not paper sounds.
-
 Avoid excessive or distracting sound effects. Sound effects must not overpower Arabic narration.
 
 Music, when requested, must complement the genre:
